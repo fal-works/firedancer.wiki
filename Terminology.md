@@ -1,5 +1,3 @@
-## Terminology
-
 ### Core mechanics
 
 #### Frame
